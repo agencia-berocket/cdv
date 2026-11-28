@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-20T13:40:57.029Z",
+  "generatedAt": "2026-11-28T19:39:15.991Z",
   "range": {
-    "startDate": "2026-11-14",
-    "endDate": "2026-11-20"
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-28"
   },
   "reportingTimezone": "America/Sao_Paulo",
   "refreshSeconds": 60,
@@ -11,53 +11,112 @@
     "ga4": {
       "source": "ga4",
       "range": {
-        "startDate": "2026-11-14",
-        "endDate": "2026-11-20"
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
       },
-      "status": "not_configured",
-      "attemptedAt": "2026-11-20T13:40:41.564Z",
-      "updatedAt": null,
-      "data": null,
-      "error": {
-        "code": "not_configured",
-        "message": "Configure a conta de serviço Google no servidor."
-      }
+      "status": "ok",
+      "attemptedAt": "2026-11-28T19:39:10.766Z",
+      "updatedAt": "2026-11-28T19:39:13.260Z",
+      "data": {
+        "users": 39,
+        "sessions": 47,
+        "events": 190,
+        "engagementRate": 0.3404255319148936,
+        "averageSessionDuration": 129.8143010638298,
+        "timezone": "America/Rio_Branco",
+        "daily": [
+          {
+            "date": "20261122",
+            "sessions": 4,
+            "users": 3
+          },
+          {
+            "date": "20261123",
+            "sessions": 9,
+            "users": 8
+          },
+          {
+            "date": "20261124",
+            "sessions": 10,
+            "users": 9
+          },
+          {
+            "date": "20261125",
+            "sessions": 13,
+            "users": 11
+          },
+          {
+            "date": "20261126",
+            "sessions": 4,
+            "users": 3
+          },
+          {
+            "date": "20261127",
+            "sessions": 4,
+            "users": 4
+          },
+          {
+            "date": "20261128",
+            "sessions": 3,
+            "users": 3
+          }
+        ],
+        "channels": [
+          {
+            "channel": "Direct",
+            "sessions": 25
+          },
+          {
+            "channel": "Organic Search",
+            "sessions": 12
+          },
+          {
+            "channel": "Paid Search",
+            "sessions": 5
+          },
+          {
+            "channel": "Referral",
+            "sessions": 5
+          }
+        ]
+      },
+      "error": null
     },
     "realtime": {
       "source": "realtime",
       "range": null,
-      "status": "not_configured",
-      "attemptedAt": "2026-11-20T13:40:41.565Z",
-      "updatedAt": null,
-      "data": null,
-      "error": {
-        "code": "not_configured",
-        "message": "Configure a conta de serviço Google no servidor."
-      }
+      "status": "ok",
+      "attemptedAt": "2026-11-28T19:39:10.852Z",
+      "updatedAt": "2026-11-28T19:39:12.517Z",
+      "data": {
+        "activeUsers": 0,
+        "windowMinutes": 30
+      },
+      "error": null
     },
     "gsc": {
       "source": "gsc",
       "range": {
-        "startDate": "2026-11-14",
-        "endDate": "2026-11-20"
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
       },
-      "status": "not_configured",
-      "attemptedAt": "2026-11-20T13:40:41.566Z",
+      "status": "error",
+      "attemptedAt": "2026-11-28T19:39:10.852Z",
       "updatedAt": null,
       "data": null,
       "error": {
-        "code": "not_configured",
-        "message": "Configure a conta de serviço Google no servidor."
+        "code": "permission_denied",
+        "message": "A fonte retornou HTTP 403. Habilite a API correspondente no projeto Google Cloud da conta de serviço."
       }
     },
     "ads": {
       "source": "ads",
       "range": {
-        "startDate": "2026-11-14",
-        "endDate": "2026-11-20"
+        "startDate": "2026-11-22",
+        "endDate": "2026-11-28"
       },
       "status": "not_configured",
-      "attemptedAt": "2026-11-20T13:40:41.566Z",
+      "attemptedAt": "2026-11-28T19:39:10.857Z",
       "updatedAt": null,
       "data": null,
       "error": {
@@ -69,8 +128,8 @@
       "source": "geo",
       "range": null,
       "status": "ok",
-      "attemptedAt": "2026-11-20T13:40:41.566Z",
-      "updatedAt": "2026-11-20T13:40:41.572Z",
+      "attemptedAt": "2026-11-28T19:39:10.857Z",
+      "updatedAt": "2026-11-28T19:39:10.949Z",
       "data": {
         "latest": {
           "id": "rodada-2026-09-24",
@@ -635,7 +694,7 @@
       "source": "cwv",
       "range": null,
       "status": "not_configured",
-      "attemptedAt": "2026-11-20T13:40:41.570Z",
+      "attemptedAt": "2026-11-28T19:39:10.865Z",
       "updatedAt": null,
       "data": null,
       "error": {
