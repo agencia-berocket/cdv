@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T19:39:15.991Z",
+  "generatedAt": "2026-12-04T12:36:26.148Z",
   "range": {
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-28"
+    "startDate": "2026-11-28",
+    "endDate": "2026-12-04"
   },
   "reportingTimezone": "America/Sao_Paulo",
   "refreshSeconds": 60,
@@ -11,72 +11,71 @@
     "ga4": {
       "source": "ga4",
       "range": {
-        "startDate": "2026-11-22",
-        "endDate": "2026-11-28"
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-04"
       },
       "status": "ok",
-      "attemptedAt": "2026-11-28T19:39:10.766Z",
-      "updatedAt": "2026-11-28T19:39:13.260Z",
+      "attemptedAt": "2026-12-04T12:36:21.561Z",
+      "updatedAt": "2026-12-04T12:36:23.561Z",
       "data": {
-        "users": 39,
-        "sessions": 47,
-        "events": 190,
-        "engagementRate": 0.3404255319148936,
-        "averageSessionDuration": 129.8143010638298,
+        "users": 38,
+        "sessions": 43,
+        "events": 165,
+        "engagementRate": 0.3488372093023256,
+        "averageSessionDuration": 82.32332888372093,
         "timezone": "America/Rio_Branco",
         "daily": [
-          {
-            "date": "20261122",
-            "sessions": 4,
-            "users": 3
-          },
-          {
-            "date": "20261123",
-            "sessions": 9,
-            "users": 8
-          },
-          {
-            "date": "20261124",
-            "sessions": 10,
-            "users": 9
-          },
-          {
-            "date": "20261125",
-            "sessions": 13,
-            "users": 11
-          },
-          {
-            "date": "20261126",
-            "sessions": 4,
-            "users": 3
-          },
-          {
-            "date": "20261127",
-            "sessions": 4,
-            "users": 4
-          },
           {
             "date": "20261128",
             "sessions": 3,
             "users": 3
+          },
+          {
+            "date": "20261129",
+            "sessions": 6,
+            "users": 5
+          },
+          {
+            "date": "20261130",
+            "sessions": 12,
+            "users": 12
+          },
+          {
+            "date": "20261201",
+            "sessions": 7,
+            "users": 7
+          },
+          {
+            "date": "20261202",
+            "sessions": 6,
+            "users": 4
+          },
+          {
+            "date": "20261203",
+            "sessions": 9,
+            "users": 8
           }
         ],
         "channels": [
           {
             "channel": "Direct",
-            "sessions": 25
+            "sessions": 26
           },
           {
             "channel": "Organic Search",
-            "sessions": 12
-          },
-          {
-            "channel": "Paid Search",
-            "sessions": 5
+            "sessions": 11
           },
           {
             "channel": "Referral",
             "sessions": 5
+          },
+          {
+            "channel": "Organic Social",
+            "sessions": 1
+          },
+          {
+            "channel": "Unassigned",
+            "sessions": 1
           }
         ]
       },
@@ -86,8 +85,8 @@
       "source": "realtime",
       "range": null,
       "status": "ok",
-      "attemptedAt": "2026-11-28T19:39:10.852Z",
-      "updatedAt": "2026-11-28T19:39:12.517Z",
+      "attemptedAt": "2026-12-04T12:36:21.617Z",
+      "updatedAt": "2026-12-04T12:36:22.751Z",
       "data": {
         "activeUsers": 0,
         "windowMinutes": 30
@@ -97,11 +96,11 @@
     "gsc": {
       "source": "gsc",
       "range": {
-        "startDate": "2026-11-22",
-        "endDate": "2026-11-28"
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-04"
       },
       "status": "error",
-      "attemptedAt": "2026-11-28T19:39:10.852Z",
+      "attemptedAt": "2026-12-04T12:36:21.617Z",
       "updatedAt": null,
       "data": null,
       "error": {
@@ -112,11 +111,11 @@
     "ads": {
       "source": "ads",
       "range": {
-        "startDate": "2026-11-22",
-        "endDate": "2026-11-28"
+        "startDate": "2026-11-28",
+        "endDate": "2026-12-04"
       },
       "status": "not_configured",
-      "attemptedAt": "2026-11-28T19:39:10.857Z",
+      "attemptedAt": "2026-12-04T12:36:21.620Z",
       "updatedAt": null,
       "data": null,
       "error": {
@@ -128,8 +127,8 @@
       "source": "geo",
       "range": null,
       "status": "ok",
-      "attemptedAt": "2026-11-28T19:39:10.857Z",
-      "updatedAt": "2026-11-28T19:39:10.949Z",
+      "attemptedAt": "2026-12-04T12:36:21.620Z",
+      "updatedAt": "2026-12-04T12:36:21.679Z",
       "data": {
         "latest": {
           "id": "rodada-2026-09-24",
@@ -694,7 +693,7 @@
       "source": "cwv",
       "range": null,
       "status": "not_configured",
-      "attemptedAt": "2026-11-28T19:39:10.865Z",
+      "attemptedAt": "2026-12-04T12:36:21.625Z",
       "updatedAt": null,
       "data": null,
       "error": {
